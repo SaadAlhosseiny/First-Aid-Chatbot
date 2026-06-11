@@ -1,4 +1,4 @@
-question,answer,intent
+Question,answer,intent
 How do I treat a burn?,Cool the burn under cool running water for at least 20 minutes. Remove clothing or jewellery near the burn. Cover loosely with cling film. Do NOT apply creams or butter. Call 999 if severe.,burns
 What to do for a burn?,Run cool water over the burn for at least 20 minutes. Do not use ice or butter. Cover with cling film. Seek medical help if the burn is large or deep.,burns
 Someone got burned what should I do?,Immediately cool with running water for 20 minutes. Remove nearby jewellery. Cover loosely. Call 111 or 999 for serious burns.,burns
@@ -15,6 +15,11 @@ First aid for bleeding,Apply firm pressure with a clean dressing. Keep pressing 
 My finger is cut and bleeding,Press firmly on it with a clean cloth. Elevate your hand above heart level. Apply pressure for at least 10 minutes. Go to A&E if it does not stop.,bleeding
 How to bandage a bleeding wound?,Place a clean pad on the wound and press firmly. Bandage over the pad tightly. If blood soaks through add another pad on top do not remove the first.,bleeding
 Nosebleed treatment,Sit upright and lean slightly forward. Pinch the soft part of your nose firmly for 10-15 minutes. Breathe through your mouth. Do not tilt your head back.,bleeding
+"I have a deep gash and blood is spurting out, help!",Apply hard pressure directly on the wound. Use a clean cloth or even your hands. Spurting blood means an artery is cut - call 999 immediately.,bleeding
+"How to use a tourniquet for life-threatening bleeding?",Place the tourniquet 2-3 inches above the wound. Tighten until bleeding stops completely. Note the time it was applied. Call 999.,bleeding
+"My wound is soaking through multiple bandages what now?",Do not remove the first bandage. Place another thick pad on top and increase pressure. Keep the limb elevated. Call 999.,bleeding
+"What is the first aid for an arterial hemorrhage?",Call 999 immediately. This is a critical emergency. Apply maximum pressure to the site. Do not stop until help arrives.,bleeding
+"There is a lot of blood from a puncture wound",Pressure is key. Clean the area if possible but prioritize stopping the blood flow with a firm pad. Seek urgent medical care.,bleeding
 What to do if someone is choking?,If they can cough encourage them to cough. If they cannot breathe give up to 5 back blows between shoulder blades then 5 abdominal thrusts. Call 999 if it does not clear.,choking
 How to help a choking person?,Give up to 5 firm back blows with the heel of your hand between the shoulder blades. If that fails give up to 5 abdominal thrusts. Call 999 if airway remains blocked.,choking
 Person is choking what do I do?,Lean them forward and give 5 back blows between shoulder blades. If that does not work give 5 abdominal thrusts. Call 999 and keep repeating until help arrives.,choking
